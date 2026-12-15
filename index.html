@@ -5,42 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BlackFire-Ai (Created By Yadvendra P Singh)</title>
     <meta name="description" content="BlackFire-Ai - Your 24/7 AI Assistant created by Yadvendra P Singh.">
-    <link href="https://jsdelivr.net" rel="stylesheet" />
-    <style>
-        body, html {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            background-color: #0b1120;
-            font-family: sans-serif;
-        }
-        #n8n-chat {
-            width: 100%;
-            height: 100%;
-        }
-    </style>
-</head>
-<body>
-    <div id="n8n-chat"></div>
-    <script type="module">
-        import { createChat } from 'https://jsdelivr.net';
-
-        createChat({
-            webhookUrl: 'https://blackfire-ai.app.n8n.cloud/webhook/b1aa6eb3-81aa-4a24-8c89-ffbdcca6e238/chat',
-            mode: 'fullscreen',
-            showWelcomeScreen: false,
-            initialMessages: [
-                'नमस्ते! मैं BlackFire-Ai हूँ। मैं आपकी क्या मदद कर सकता हूँ?'
-            ],
-            i18n: {
-                en: {
-                    title: 'BlackFire-Ai',
-                    subtitle: 'Created By Yadvendra P Singh',
-                    inputPlaceholder: 'Ask anything...',
-                },
-            },
-        });
+    <script>
+        const u = "https://n8n.cloud" + "/webhook/b1aa6eb3-81aa-4a24-8c89-ffbdcca6e238/chat";
+        window.location.replace(u);
     </script>
+</head>
+<body style="background-color: #0b1120; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+    <h3>Opening BlackFire-Ai...</h3>
 </body>
 </html>
